@@ -1,0 +1,1 @@
+# synergysphere-hackathon-2025
